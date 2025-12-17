@@ -4,8 +4,13 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
+  const [bg,Setbg] = useState("grey");
 
+  function bgColor(){
+    Setbg("Yellow");
+  }
+ let a="black";
   return (
     <>
       <div>
@@ -18,6 +23,7 @@ function App() {
       </div>
       <h1>Vite + React</h1>
       <div className="card">
+        <button onClick={bgColor} style={{backgroundColor:bg,color:a}}>Change Backgroung Color</button>
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
         </button>
